@@ -103,3 +103,13 @@ An agent with the skill gets a reasonable first pass. These took many rounds of 
 ## License
 
 MIT. See [LICENSE](LICENSE). The sound-effect lettering and the toggle frames were generated with GPT Image (through Higgsfield) for this project.
+
+
+## Self Hosting
+You may deploy this stack on your own infrastructure.
+Commercial usage is allowed under the license terms.
+## Support Channels
+- Bug reports → Issues
+- Deployment questions → Discussions
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
