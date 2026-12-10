@@ -113,3 +113,17 @@ Commercial usage is allowed under the license terms.
 - Deployment questions → Discussions
 ## License
 [![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
+
+
+## Project Stats
+
+![Stars](https://img.shields.io/github/stars/Nelinorwray/sakuga-vfx?style=social)
+![Forks](https://img.shields.io/github/forks/Nelinorwray/sakuga-vfx?style=social)
+![Contributors](https://img.shields.io/github/contributors/Nelinorwray/sakuga-vfx)
+![Issues](https://img.shields.io/github/issues/Nelinorwray/sakuga-vfx)
+![PRs](https://img.shields.io/github/issues-pr/Nelinorwray/sakuga-vfx)
+
+![Build Status](https://img.shields.io/github/actions/workflow/status/Nelinorwray/sakuga-vfx/ci.yml/main)
+![Coverage](https://img.shields.io/codecov/c/github/Nelinorwray/sakuga-vfx/main)
+![Last Commit](https://img.shields.io/github/last-commit/Nelinorwray/sakuga-vfx)
+![License](https://img.shields.io/github/license/Nelinorwray/sakuga-vfx)
